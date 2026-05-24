@@ -1,0 +1,24 @@
+# Compiled output
+out/
+*.class
+*.jar
+
+# Build artifacts
+manifest.txt
+sources.txt
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.eclipse
+.settings/
+.project
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
